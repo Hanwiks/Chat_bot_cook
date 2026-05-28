@@ -1,5 +1,5 @@
 # Telegram-бот для кулинарии.
-# 🍳 Recipe AI Bot (Aiogram 3 + G4F) [Google Colab Version]
+# Recipe AI Bot (Aiogram 3 + G4F) [Google Colab Version]
 
 Telegram-бот для автоматической генерации кулинарных рецептов по списку ингредиентов. Проект полностью адаптирован для запуска и тестирования внутри облачной платформы **Google Colab** на базе бесплатного ИИ (GPT-4).
 
